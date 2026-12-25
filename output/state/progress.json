@@ -1,6 +1,6 @@
 {
   "round": 1,
-  "cursor": 107916000,
+  "cursor": 108316000,
   "done_ports": [
     443,
     9443,
@@ -10,13 +10,13 @@
     2053
   ],
   "stats": {
-    "open": 274050,
-    "in_range": 224032,
+    "open": 275068,
+    "in_range": 224357,
     "verified": 40
   },
   "fingerprint": "097053377c19b59a1fbc64b32906622b8e3dd6fb",
   "total": 205012224,
   "round_started": "2026-11-27 07:11:48",
   "port": 8080,
-  "updated": "2026-12-25 03:54:34"
+  "updated": "2026-12-25 04:04:32"
 }
